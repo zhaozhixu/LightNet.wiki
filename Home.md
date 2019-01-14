@@ -1,4 +1,4 @@
-# A light weight neural network frontend framework for different software/hardware backends.
+A light weight neural network frontend framework for different software/hardware backends.
 
 ## Getting Started
 
