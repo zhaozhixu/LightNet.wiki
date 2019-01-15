@@ -1,4 +1,5 @@
-A light weight neural network frontend framework for different software/hardware backends.
+A light weight neural network frontend framework for different software/hardware
+backends.
 
 ## Getting Started
 
@@ -10,17 +11,22 @@ Required packages can be installed using the following command:
 ```
 sudo apt-get install build-essential perl git pkg-config check
 ```
-#### Build with CUDA
+
+* Build with CUDA
+
 If you want to build with CUDA support, you also have to install CUDA 8.0
 (or later) according to their website [CUDA Toolkit](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html).
-Remember to put `nvcc` (usually in `/usr/local/cuda/bin`) in environment variable `PATH`.
+Remember to put `nvcc` (usually in `/usr/local/cuda/bin`) in environment variable
+`PATH`.
 
-#### Build with cuDNN
+* Build with cuDNN
+
 If you want to build with cuDNN support, you also have to install CUDA 8.0 
 (or later) and cuDNN 7.0 (or later) libraries, according to their websites [CUDA Toolkit](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
 and [cuDNN](https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html).
 
-#### Build with TensorRT
+* Build with TensorRT
+
 If you want to build with TensorRT support, you also have to install CUDA 8.0 
 (or later) and TensorRT 3.0 (or later) libraries, according to their websites [CUDA Toolkit](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
 and [TensorRT](https://docs.nvidia.com/deeplearning/sdk/tensorrt-install-guide/index.html).
@@ -54,10 +60,10 @@ and [TensorRT](https://docs.nvidia.com/deeplearning/sdk/tensorrt-install-guide/i
     if you want to build with CUDA support.
     Detailed `./configure` options can be displayed using `./configure -h`.
 
-    After that, use `make` to compile the library, and optionally, run the tests with
-    `make test`. Then `make install` to copy the library files and headers into 
-    the installation directory, or `sudo make install` if you don't have the
-    permissions with that directory.
+    After that, use `make` to compile the library, and optionally, run the tests
+    with `make test`. Then `make install` to copy the library files and headers
+    into the installation directory, or `sudo make install` if you don't have 
+    the permissions with that directory.
 
 3.  Other `make` options
 
@@ -67,18 +73,19 @@ and [TensorRT](https://docs.nvidia.com/deeplearning/sdk/tensorrt-install-guide/i
     the installation directory.
 
 ### Usage
-After compilation, use `lightnet -h` to learn the usage for this program, as follows.
+After compilation, use `lightnet -h` to learn the usage for this program, as 
+follows.
 ```
 Usage: lightnet [OPTION...] SOURCE
 Apply compilation procedures to SOURCE according to the options.
-When SOURCE is -, read standard input.
+If SOURCE is -, read standard input.
 
 Options:
   -h, --help             display this message
   -v, --version          display version information
-  -o, --outfile=FILE     specify output file name; when FILE is -, print to
-                         standard output; when FILE is !, do not print
-                         (default: out.json)
+  -o, --outfile=FILE     specify output file name; if FILE is -, print to\n\
+                         standard output; if FILE is !, do not print;\n\
+                         (default: out.json)\n\
   -t, --target=TARGET    specify target platform (default: cpu)
   -c, --compile          compile only; do not run
   -r, --run              run only; do not compile; SOURCE should have been
