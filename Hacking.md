@@ -2,9 +2,10 @@
 
 * [Submit an issue](https://github.com/zhaozhixu/LightNet/issues/new) if you
 found a bug or have a feature request.
-* [Open a pull request](https://github.com/zhaozhixu/LightNet/compare) when 
-you prepared to contribute. Before that, it is encouraged to open an issue to
-discuss.
+* [Fork](https://github.com/zhaozhixu/LightNet/fork) and 
+[open a pull request](https://github.com/zhaozhixu/LightNet/compare)
+when you prepared to contribute. Before that, it is encouraged to open an issue
+to discuss.
 * When committing to the git repository make sure to include a meaningful 
 commit message. Commit messages should have the following format:
 
