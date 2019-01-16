@@ -1,3 +1,5 @@
+LightNet is a lightweight neural network compiler framework for different
+software/hardware backends.
 
 ## Prerequisites
 The following steps have been tested for Ubuntu 16.04 but should work with
