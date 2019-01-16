@@ -18,4 +18,3 @@ found a bug or have a feature request.
 
 * [Commit Guidelines](https://github.com/zhaozhixu/LightNet/wiki/Hacking#Commit-Guidelines)
 * [Code Conventions](https://github.com/zhaozhixu/LightNet/wiki/Hacking#Code-Conventions)
-* [Programming Best Practices](https://github.com/zhaozhixu/LightNet/wiki/Hacking#Programming-Best-Practices)

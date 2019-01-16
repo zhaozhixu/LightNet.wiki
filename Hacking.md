@@ -1,5 +1,24 @@
 ## Commit Guidelines
 
+* [Submit an issue](https://github.com/zhaozhixu/LightNet/issues/new) if you
+found a bug or have a feature request.
+* [Open a pull request](https://github.com/zhaozhixu/LightNet/compare) when 
+you prepared to contribute. Before that, it is encouraged to open an issue to
+discuss.
+* When committing to the git repository make sure to include a meaningful 
+commit message. Commit messages should have the following format:
+
+```
+Short explanation of the commit
+
+Longer explanation explaining exactly what's changed, whether any
+external or private interfaces changed, what bugs were fixed (with bug
+tracker reference if applicable) and so forth. Be concise but not too brief.
+```
+
+When committing code on behalf of others use the --author option, e.g.
+`git commit -a --author "Joe Coder <joe@coder.org>"` and --signoff.
+    
 ## Code Conventions
 
 * Indent the C code with 4 spaces.
@@ -51,13 +70,8 @@ int function(int x)
   4. Avoid trailing whitespace.
   
 * Don't hide pointers with `typedef`. Bad example:
-
-```
-typedef struct foo * foo;
-```
+`typedef struct foo * foo;`
 
 * As a general rule of thumb, follow the same coding style as the surrounding
   code.
-
-## Programming Best Practices
 
