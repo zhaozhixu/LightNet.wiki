@@ -16,4 +16,3 @@ found a bug or have a feature request.
 * [Open a pull request](https://github.com/zhaozhixu/LightNet/compare) when you
 prepared to contribute. Before that, it is encouraged to open an issue to 
 discuss.
-
