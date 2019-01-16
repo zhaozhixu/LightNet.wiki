@@ -10,20 +10,23 @@ Required packages can be installed using the following command:
 sudo apt-get install build-essential perl git pkg-config check
 ```
 
-* Build with CUDA
+This project depends on [TensorLight](https://github.com/zhaozhixu/TensorLight),
+a lightweight tensor operation library. Install it according to [its repository](https://github.com/zhaozhixu/TensorLight) before compiling LightNet.
+
+* (Optional) CUDA dependency
 
 If you want to build with CUDA support, you also have to install CUDA 8.0
 (or later) according to their website [CUDA Toolkit](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html).
 Remember to put `nvcc` (usually in `/usr/local/cuda/bin`) in environment variable
 `PATH`.
 
-* Build with cuDNN
+* (Optional) cuDNN dependency
 
 If you want to build with cuDNN support, you also have to install CUDA 8.0 
 (or later) and cuDNN 7.0 (or later) libraries, according to their websites [CUDA Toolkit](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
 and [cuDNN](https://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html).
 
-* Build with TensorRT
+* (Optional) TensorRT dependency
 
 If you want to build with TensorRT support, you also have to install CUDA 8.0 
 (or later) and TensorRT 3.0 (or later) libraries, according to their websites [CUDA Toolkit](http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)

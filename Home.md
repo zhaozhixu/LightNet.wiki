@@ -9,12 +9,9 @@ backends.
 
 ## Documentation
 
-## Communication
+## Hacking
 
 * [Submit an issue](https://github.com/zhaozhixu/LightNet/issues/new) if you 
 found a bug or have a feature request.
-
-## Hacking
-
 * [Commit Guidelines](https://github.com/zhaozhixu/LightNet/wiki/Hacking#Commit-Guidelines)
 * [Code Conventions](https://github.com/zhaozhixu/LightNet/wiki/Hacking#Code-Conventions)
