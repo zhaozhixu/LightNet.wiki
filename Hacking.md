@@ -38,7 +38,7 @@ When committing code on behalf of others use the --author option, e.g.
   
   E.g.:
 
-```c
+``` c
 int function(int x)
 {
     if (condition) {
