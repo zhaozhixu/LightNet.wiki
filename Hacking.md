@@ -38,7 +38,7 @@ When committing code on behalf of others use the --author option, e.g.
   
   E.g.:
 
-```
+```c
 int function(int x)
 {
     if (condition) {
@@ -64,7 +64,7 @@ int function(int x)
 ```
 
 * Spaces
-  1. Use a space after control-flow keywords: `if, switch, case, for, do, while`
+  1. Use a space after control-flow keywords: `if, switch, case, for, do, while`.
   2. Use a space after each comma.
   3. Use spaces around most binary and ternary operators but no space
   after unary operators.
