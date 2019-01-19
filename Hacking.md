@@ -46,11 +46,6 @@ int function(int x)
         do b;
     }
 
-    do {
-        do c;
-        do d;
-    } while (condition);
-
     if (condition)
         do e;
 
@@ -60,6 +55,11 @@ int function(int x)
     } else {
         do h;
     }
+
+    do {
+        do c;
+        do d;
+    } while (condition);
 }
 ```
 
@@ -68,7 +68,7 @@ int function(int x)
   2. Use a space after each comma.
   3. Use spaces around most binary and ternary operators but no space
   after unary operators.
-  4. Avoid trailing whitespace.
+  4. Avoid trailing space.
   
 * Don't hide pointers with `typedef`. Bad example:
 `typedef struct foo * foo;`
